@@ -1,0 +1,6 @@
+{
+  "name": "Expedition Ledger",
+  "description": "A nostalgic parchment field-journal family chore Kanban board, open bounty board, and reward tracker PWA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
